@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — Nuova Collezione Alta Moda Uomo e Donna</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__logo">AURA</h1>
+            
+            <button class="header__toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu di navigazione">
+                <span class="header__toggle-bar"></span>
+                <span class="header__toggle-bar"></span>
+            </button>
+
+            <nav id="main-nav" class="header__nav" aria-label="Navigazione principale">
+                <ul class="header__menu">
+                    <li class="header__item"><a href="#collezione-donna" class="header__link">Donna</a></li>
+                    <li class="header__item"><a href="#collezione-uomo" class="header__link">Uomo</a></li>
+                    <li class="header__item"><a href="#chi-siamo" class="header__link">La Maison</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <section class="hero" aria-label="Presentazione della nuova collezione">
+            <div class="hero__content">
+                <p class="hero__subtitle">Sfilata Co-Ed 2026</p>
+                <h2 class="hero__title">L'Essenza della Forma</h2>
+                <p class="hero__description">Una convergenza di linee minimali, tessuti scultorei and texture d'alta moda che ridefiniscono il guardaroba contemporaneo Uomo e Donna.</p>
+                <div class="hero__actions">
+                    <a href="#collezione-donna" class="hero__button hero__button--primary">Esplora Donna</a>
+                    <a href="#collezione-uomo" class="hero__button hero__button--secondary">Esplora Uomo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="collezione-donna" class="collection collection--donna" aria-labelledby="donna-title">
+            <header class="collection__header">
+                <h2 id="donna-title" class="collection__title">Collezione Prêt-à-Porter Donna</h2>
+                <p class="collection__subtitle">Silhouetted fluide e geometrie rigorose studiate per il corpo femminile.</p>
+            </header>
+
+            <article class="collection__season">
+                <h3 class="collection__season-title">Autunno / Inverno</h3>
+                <div class="collection__grid">
+                    <figure class="collection__item">
+                        <img src="download/Female_model_wearing_blouse_skirt_202605201728.jpeg" alt="Modella indossa un cappotto bianco scultoreo e un completo blouse-skjirt in un ambiente luminoso." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Cappotto Scultoreo Avorio</span>
+                            <span class="collection__item-detail">Lana d'Alpaca e Seta</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="collection__item">
+                        <img src="download/Woman_wearing_sculptural_coat_202605201728_2.jpeg" alt="Modella in cappotto scultoreo chiaro in un ambiente neutro, evidenziando tagli minimal e tessuti fluidi." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Abito Drappeggiato Noir</span>
+                            <span class="collection__item-detail">Crepe de Chine</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article class="collection__season">
+                <h3 class="collection__season-title">Primavera / Estate</h3>
+                <div class="collection__grid">
+                    <figure class="collection__item">
+                        <img src="download/Woman_wearing_summer_suit_202605201728.jpeg" alt="Modella con completo estivo color sabbia in lino leggero e silhouette fluida." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Tailleur Fluido Sabbia</span>
+                            <span class="collection__item-detail">Lino e Seta Organica</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="collection__item">
+                        <img src="download/Woman_wearing_summer_suit_202605201728_2.jpeg" alt="Dettaglio di un completo estivo raffinato con texture leggere e colori naturali." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Blusa Organza Solare</span>
+                            <span class="collection__item-detail">100% Seta Naturale</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+
+        <section id="collezione-uomo" class="collection collection--uomo" aria-labelledby="uomo-title">
+            <header class="collection__header">
+                <h2 id="uomo-title" class="collection__title">Collezione Prêt-à-Porter Uomo</h2>
+                <p class="collection__subtitle">Il deconstructivismo incontra la traditione sartoriale maschile.</p>
+            </header>
+
+            <article class="collection__season">
+                <h3 class="collection__season-title">Autunno / Inverno</h3>
+                <div class="collection__grid">
+                    <figure class="collection__item">
+                        <img src="download/Male_model_burgundy_jacket_202605201728.jpeg" alt="Modello maschile con giacca bordeaux destrutturata e dolcevita grigio antracite." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Giacca Destrutturata Cashmere</span>
+                            <span class="collection__item-detail">Bordeaux e Antracite</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="collection__item">
+                        <img src="download/Man_wearing_waterproof_overcoat_202605201728.jpeg" alt="Modello con soprabito tecnico impermeabile color fango in un contesto architettonico moderno." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Overcoat Tecnico Minimale</span>
+                            <span class="collection__item-detail">Tessuto Antipioggia e Lana Melange</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article class="collection__season">
+                <h3 class="collection__season-title">Primavera / Estate</h3>
+                <div class="collection__grid">
+                    <figure class="collection__item">
+                        <img src="download/_202605201728.jpeg" alt="Abito estivo grigio perla indossato da un modello con camicia collo coreano." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Doppiopetto Estivo Grigio Perla</span>
+                            <span class="collection__item-detail">Fresco Lana Super 120s</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="collection__item">
+                        <img src="download/Man_wearing_summer_suit_202605201728.jpeg" alt="Dettaglio di completo estivo maschile su sfondo chiaro con linee pulite." class="collection__image" width="600" height="800">
+                        <figcaption class="collection__caption">
+                            <span class="collection__item-name">Camicia Popeline Strutturata</span>
+                            <span class="collection__item-detail">Cotone Egiziano</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+
+        <section id="chi-siamo" class="about" aria-labelledby="about-title">
+            <div class="about__container">
+                <div class="about__content">
+                    <h2 id="about-title" class="about__title">La Maison Aura</h2>
+                    <p class="about__lead">Fondata sull'equilibrio tra architettura e sartoria, Aura celebra la purezza delle materie prime e la precisione del taglio artigianale.</p>
+                    <p class="about__text">Ogni pezzo nasce nel nostro atelier centrale, dove designer e maestri artigiani lavorano all'unisono per eliminare il superfluo. La nostra filosofia non segue il ritmo frenetico delle stagioni commerciali, ma propone un'estetica senza tempo, pensata per durare e per definire un'eleganza sussurrata, mai esibita.</p>
+                    <p class="about__text">Dal 2012, sfiliziamo le nostre idee riducendo al minimo l'impatto ambientale, selezionando esclusivamente filati biologici tracciati e laboratori locali certificati.</p>
+                </div>
+                <div class="about__image-wrapper">
+                    <img src="download/La_Maison_—_Atelier_(placeholder-atelier.jpg)Prompt__202605201728.jpeg" alt="Dettaglio dell'atelier Aura con un ambiente che esprime sartoria e artigianalità moderna." class="about__image" width="800" height="600">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__brand">
+                <p class="footer__logo">AURA</p>
+                <p class="footer__tagline">Purezza, Forma, Tempo.</p>
+            </div>
+            <div class="footer__meta">
+                <p class="footer__copyright">&copy; 2026 AURA Studio S.r.l. Tutti i diritti riservati.</p>
+                <p class="footer__address">Via della Spiga, 12 — Milano, Italia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./add.js"></script>
+</body>
+</html>
